@@ -926,5 +926,26 @@
     "ig_story_ids": []
    }
   ]
+ },
+ {
+  "venue": "navidad-2026",
+  "title": "Navidad",
+  "subtitle": "Cena de Navidad",
+  "line": "Viernes 18 de diciembre · 21 h",
+  "photos": [],
+  "approved": true,
+  "status": "published",
+  "ig_story_ids": [],
+  "opening_published": true,
+  "events": [
+   {
+    "id": "navidad-2026",
+    "photos": [
+     "assets/navidad-2026/story.jpg"
+    ],
+    "status": "pending",
+    "ig_story_ids": []
+   }
+  ]
  }
 ]

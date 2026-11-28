@@ -620,8 +620,25 @@
   "published_at": "2026-11-27T19:06:59+00:00"
  },
  {
-  "id": "313208466",
+  "id": "navidad-2026",
   "order": 31,
+  "kind": "announcement",
+  "event_title": "Cena de Navidad 2026 - La Mesa Arcoíris",
+  "event_date": "2026-12-18T21:00:00+01:00",
+  "caption": "🎄 Cena de Navidad de La Mesa Arcoíris\n\n¡Llega la Navidad y queremos celebrarla juntos! Nos vemos para nuestra cena navideña: buena comida, mejor compañía y nuestro tradicional amigo invisible 🎁\n\n🗓️ Viernes 18 de diciembre · 21:00 h\n🎁 Con amigo invisible\n\n¿Te apuntas? Déjanos un comentario y te guardamos sitio 🌈\n\n#LaMesaArcoiris #GayBarcelona #AmigosGays #BarcelonaLGBT #QuedadasBarcelona #Navidad #CenaDeNavidad #AmigoInvisible",
+  "photos": [
+   {
+    "src": "assets/navidad-2026/post.jpg",
+    "fit": "contain",
+    "enhance": false
+   }
+  ],
+  "approved": true,
+  "status": "pending"
+ },
+ {
+  "id": "313208466",
+  "order": 32,
   "meetup_url": "https://www.meetup.com/la-mesa-arcoiris/events/313208466/",
   "event_title": "Tardeo y Pizza a la Napolitana - Mesa Arcoíris y Gay Meeting Point unidos",
   "event_date": "2026-02-13T19:00:00+01:00",
@@ -642,7 +659,7 @@
  },
  {
   "id": "312745472",
-  "order": 32,
+  "order": 33,
   "meetup_url": "https://www.meetup.com/la-mesa-arcoiris/events/312745472/",
   "event_title": "Tomamos algo en La Federica - Amigos Gays de la Mesa Arcoíris",
   "event_date": "2026-02-20T19:00:00+01:00",
@@ -663,7 +680,7 @@
  },
  {
   "id": "312745465",
-  "order": 34,
+  "order": 35,
   "meetup_url": "https://www.meetup.com/la-mesa-arcoiris/events/312745465/",
   "event_title": "Restaurante Griego - Amigos Gays de la Mesa Arcoíris",
   "event_date": "2026-02-20T21:00:00+01:00",
@@ -684,7 +701,7 @@
  },
  {
   "id": "312912446",
-  "order": 35,
+  "order": 36,
   "meetup_url": "https://www.meetup.com/la-mesa-arcoiris/events/312912446/",
   "event_title": "Restaurante vietnamita - Amigos Gays de la Mesa Arcoíris",
   "event_date": "2026-02-27T21:00:00+01:00",
@@ -705,7 +722,7 @@
  },
  {
   "id": "313570951",
-  "order": 36,
+  "order": 37,
   "meetup_url": "https://www.meetup.com/la-mesa-arcoiris/events/313570951/",
   "event_title": "Tomamos algo en Boxer Cafe - Amigos Gays de la Mesa Arcoíris",
   "event_date": "2026-03-06T19:15:00+01:00",
@@ -722,7 +739,7 @@
  },
  {
   "id": "312944379",
-  "order": 37,
+  "order": 38,
   "meetup_url": "https://www.meetup.com/la-mesa-arcoiris/events/312944379/",
   "event_title": "Tapeo en Bocachancla - Amigos Gays de la Mesa Arcoíris",
   "event_date": "2026-03-06T21:00:00+01:00",
@@ -743,7 +760,7 @@
  },
  {
   "id": "313001782",
-  "order": 39,
+  "order": 40,
   "meetup_url": "https://www.meetup.com/la-mesa-arcoiris/events/313001782/",
   "event_title": "12 Marzo: Pizza a la Napoletana - Amigos gays de la mesa Arcoíris",
   "event_date": "2026-03-13T09:45:46+01:00",
@@ -765,7 +782,7 @@
  },
  {
   "id": "312745615",
-  "order": 40,
+  "order": 41,
   "meetup_url": "https://www.meetup.com/la-mesa-arcoiris/events/312745615/",
   "event_title": "Tomamos algo en Boxer - Amigos Gays de la Mesa Arcoíris",
   "event_date": "2026-03-13T19:15:00+01:00",
@@ -782,7 +799,7 @@
  },
  {
   "id": "313831797",
-  "order": 41,
+  "order": 42,
   "meetup_url": "https://www.meetup.com/la-mesa-arcoiris/events/313831797/",
   "event_title": "19 Marzo: Pizza a la Napoletana - Amigos gays de la mesa Arcoíris",
   "event_date": "2026-03-19T21:00:00+01:00",
@@ -804,7 +821,7 @@
  },
  {
   "id": "313111945",
-  "order": 42,
+  "order": 43,
   "meetup_url": "https://www.meetup.com/la-mesa-arcoiris/events/313111945/",
   "event_title": "La Rioja Pasión 3",
   "event_date": "2026-03-20T10:00:00+01:00",
@@ -821,7 +838,7 @@
  },
  {
   "id": "312745540",
-  "order": 44,
+  "order": 45,
   "meetup_url": "https://www.meetup.com/la-mesa-arcoiris/events/312745540/",
   "event_title": "AperiPizza! - Amigos Gays de la mesa Arcoíris",
   "event_date": "2026-03-27T21:00:00+01:00",
@@ -850,7 +867,7 @@
  },
  {
   "id": "313774315",
-  "order": 45,
+  "order": 46,
   "meetup_url": "https://www.meetup.com/la-mesa-arcoiris/events/313774315/",
   "event_title": "Tomamos algo en Boxer - Amigos Gays de la Mesa Arcoíris",
   "event_date": "2026-04-10T19:30:00+02:00",
@@ -867,7 +884,7 @@
  },
  {
   "id": "313774308",
-  "order": 46,
+  "order": 47,
   "meetup_url": "https://www.meetup.com/la-mesa-arcoiris/events/313774308/",
   "event_title": "Restaurante Foz - Amigos Gays de la Mesa Arcoíris",
   "event_date": "2026-04-10T21:00:00+02:00",
@@ -884,7 +901,7 @@
  },
  {
   "id": "314088435",
-  "order": 47,
+  "order": 48,
   "meetup_url": "https://www.meetup.com/la-mesa-arcoiris/events/314088435/",
   "event_title": "Tomamos algo en Lo de Carmen - Amigos Gays de La Mesa Arcoíris",
   "event_date": "2026-04-17T19:30:00+02:00",
@@ -901,7 +918,7 @@
  },
  {
   "id": "312944436",
-  "order": 49,
+  "order": 50,
   "meetup_url": "https://www.meetup.com/la-mesa-arcoiris/events/312944436/",
   "event_title": "Pizza a la Romana - Amigos gays de la mesa Arcoíris",
   "event_date": "2026-04-17T21:00:00+02:00",
@@ -918,7 +935,7 @@
  },
  {
   "id": "314360769",
-  "order": 50,
+  "order": 51,
   "meetup_url": "https://www.meetup.com/la-mesa-arcoiris/events/314360769/",
   "event_title": "Tomamos algo en Boxer Cafe - Amigos Gays de la Mesa Arcoíris",
   "event_date": "2026-04-24T19:30:00+02:00",
@@ -935,7 +952,7 @@
  },
  {
   "id": "314360787",
-  "order": 51,
+  "order": 52,
   "meetup_url": "https://www.meetup.com/la-mesa-arcoiris/events/314360787/",
   "event_title": "Tapeo en Bocachancla - Amigos Gays de la Mesa Arcoíris",
   "event_date": "2026-04-24T21:00:00+02:00",
@@ -956,7 +973,7 @@
  },
  {
   "id": "314130257",
-  "order": 52,
+  "order": 53,
   "meetup_url": "https://www.meetup.com/la-mesa-arcoiris/events/314130257/",
   "event_title": "Tardeo en Bardaixa - Amigos Gays de la Mesa Arcoíris",
   "event_date": "2026-05-01T19:30:00+02:00",
@@ -973,7 +990,7 @@
  },
  {
   "id": "314661161",
-  "order": 54,
+  "order": 55,
   "meetup_url": "https://www.meetup.com/la-mesa-arcoiris/events/314661161/",
   "event_title": "7 Mayo: Pizza a la Napoletana - Amigos gays de la mesa Arcoíris",
   "event_date": "2026-05-07T21:00:00+02:00",
@@ -994,7 +1011,7 @@
  },
  {
   "id": "314088184",
-  "order": 55,
+  "order": 56,
   "meetup_url": "https://www.meetup.com/la-mesa-arcoiris/events/314088184/",
   "event_title": "AperiPizza! - Amigos Gays de la mesa Arcoíris",
   "event_date": "2026-05-22T21:00:00+02:00",
@@ -1016,7 +1033,7 @@
  },
  {
   "id": "314088195",
-  "order": 56,
+  "order": 57,
   "meetup_url": "https://www.meetup.com/la-mesa-arcoiris/events/314088195/",
   "event_title": "Tomamos algo en Lo de Carmen - Amigos Gays de La Mesa Arcoíris",
   "event_date": "2026-05-22T23:00:00+02:00",
@@ -1033,7 +1050,7 @@
  },
  {
   "id": "315010743",
-  "order": 57,
+  "order": 58,
   "meetup_url": "https://www.meetup.com/la-mesa-arcoiris/events/315010743/",
   "event_title": "29 Mayo: Pizza a la Napoletana - Amigos gays de la mesa Arcoíris",
   "event_date": "2026-05-29T21:00:00+02:00",
@@ -1055,7 +1072,7 @@
  },
  {
   "id": "315224942",
-  "order": 58,
+  "order": 59,
   "meetup_url": "https://www.meetup.com/la-mesa-arcoiris/events/315224942/",
   "event_title": "AperiPizza! - Amigos Gays de la mesa Arcoíris",
   "event_date": "2026-06-12T20:00:00+02:00",
@@ -1077,7 +1094,7 @@
  },
  {
   "id": "315244753",
-  "order": 59,
+  "order": 60,
   "meetup_url": "https://www.meetup.com/la-mesa-arcoiris/events/315244753/",
   "event_title": "Empanadas y Solomillos - Amigos Gays de La Mesa Arcoíris",
   "event_date": "2026-06-13T21:30:43+02:00",
@@ -1094,7 +1111,7 @@
  },
  {
   "id": "315438983",
-  "order": 60,
+  "order": 61,
   "meetup_url": "https://www.meetup.com/la-mesa-arcoiris/events/315438983/",
   "event_title": "Tapeo en Bocachancla - Amigos Gays de la Mesa Arcoíris",
   "event_date": "2026-06-27T21:00:00+02:00",
@@ -1116,7 +1133,7 @@
  },
  {
   "id": "317007047",
-  "order": 61,
+  "order": 62,
   "meetup_url": "https://www.meetup.com/la-mesa-arcoiris/events/317007047/",
   "event_title": "AperiPizza! - Amigos Gays de la mesa Arcoíris",
   "event_date": "2026-10-17T21:00:00+02:00",
@@ -1202,7 +1219,7 @@
  },
  {
   "id": "review-03",
-  "order": 33,
+  "order": 34,
   "kind": "review",
   "review": {
    "type": "event",
@@ -1229,7 +1246,7 @@
  },
  {
   "id": "review-04",
-  "order": 38,
+  "order": 39,
   "kind": "review",
   "review": {
    "type": "attributes"
@@ -1250,7 +1267,7 @@
  },
  {
   "id": "review-05",
-  "order": 43,
+  "order": 44,
   "kind": "review",
   "review": {
    "type": "quote",
@@ -1272,7 +1289,7 @@
  },
  {
   "id": "review-06",
-  "order": 48,
+  "order": 49,
   "kind": "review",
   "review": {
    "type": "event",
@@ -1299,7 +1316,7 @@
  },
  {
   "id": "review-07",
-  "order": 53,
+  "order": 54,
   "kind": "review",
   "review": {
    "type": "event",
@@ -1331,7 +1348,7 @@
  },
  {
   "id": "review-08",
-  "order": 62,
+  "order": 63,
   "kind": "review",
   "review": {
    "type": "event",

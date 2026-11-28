@@ -943,8 +943,11 @@
     "photos": [
      "assets/navidad-2026/story.jpg"
     ],
-    "status": "pending",
-    "ig_story_ids": []
+    "status": "published",
+    "ig_story_ids": [
+     "18085124501448904"
+    ],
+    "published_at": "2026-11-28T19:07:03+00:00"
    }
   ]
  }

@@ -820,7 +820,7 @@
   "approved": true,
   "status": "pending",
   "ig_story_ids": [],
-  "opening_published": false,
+  "opening_published": true,
   "events": [
    {
     "id": "313208466",
@@ -828,10 +828,16 @@
      "https://secure.meetupstatic.com/photos/event/9/f/a/0/highres_532720864.jpeg",
      "https://secure.meetupstatic.com/photos/event/6/9/7/4/highres_532586996.jpeg"
     ],
-    "status": "pending",
-    "ig_story_ids": []
+    "status": "published",
+    "ig_story_ids": [
+     "17905995309371607",
+     "18130917598910843"
+    ],
+    "published_at": "2026-11-29T19:07:32+00:00"
    }
-  ]
+  ],
+  "opening_story_id": "17946557820381124",
+  "opening_published_at": "2026-11-29T19:07:06+00:00"
  },
  {
   "venue": "phohanoi",

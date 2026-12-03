@@ -851,7 +851,7 @@
   "approved": true,
   "status": "pending",
   "ig_story_ids": [],
-  "opening_published": false,
+  "opening_published": true,
   "events": [
    {
     "id": "312912446",
@@ -859,10 +859,16 @@
      "https://secure.meetupstatic.com/photos/event/5/f/a/2/highres_532284482.jpeg",
      "https://secure.meetupstatic.com/photos/event/8/6/1/1/highres_532954321.jpeg"
     ],
-    "status": "pending",
-    "ig_story_ids": []
+    "status": "published",
+    "ig_story_ids": [
+     "18343332757275897",
+     "17876226624641672"
+    ],
+    "published_at": "2026-12-03T19:08:15+00:00"
    }
-  ]
+  ],
+  "opening_story_id": "17898295527614555",
+  "opening_published_at": "2026-12-03T19:07:53+00:00"
  },
  {
   "venue": "rioja",

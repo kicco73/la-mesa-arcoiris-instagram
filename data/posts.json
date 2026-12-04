@@ -1408,7 +1408,8 @@
    }
   ],
   "approved": true,
-  "status": "pending",
-  "ig_media_id": null
+  "status": "published",
+  "ig_media_id": "17919636792508540",
+  "published_at": "2026-12-04T15:57:03+00:00"
  }
 ]

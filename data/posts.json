@@ -1385,5 +1385,30 @@
   ],
   "approved": true,
   "status": "pending"
+ },
+ {
+  "id": "quedada-pummarola-2026-12-05",
+  "order": -1,
+  "kind": "announcement",
+  "event_title": "Quedada en Pummarola - La Mesa Arcoíris",
+  "event_date": "2026-12-05T21:00:00+01:00",
+  "caption": "🍕 Mañana quedada en Pummarola\n\n¡Mañana sábado nos vemos en Pummarola para una nueva quedada! Pizza napolitana, spritz y buena compañía en nuestro rincón de siempre.\n\n📍 Pummarola · Ronda de Sant Pau 59, Sant Antoni\n🗓️ Sábado 5 de diciembre · 21:00 h\n\n¿Te apuntas? Escríbenos por DM o déjanos un comentario y te guardamos sitio 🌈\n\n#LaMesaArcoiris #GayBarcelona #AmigosGays #BarcelonaLGBT #QuedadasBarcelona #Spritz #PizzaBarcelona",
+  "photos": [
+   {
+    "src": "https://secure.meetupstatic.com/photos/event/3/7/d/7/highres_531614295.jpeg",
+    "fit": "contain"
+   },
+   {
+    "src": "https://secure.meetupstatic.com/photos/event/8/e/2/2/highres_531756386.jpeg",
+    "fit": "cover"
+   },
+   {
+    "src": "https://secure.meetupstatic.com/photos/event/3/e/e/2/highres_536656098.jpeg",
+    "fit": "cover"
+   }
+  ],
+  "approved": true,
+  "status": "pending",
+  "ig_media_id": null
  }
 ]

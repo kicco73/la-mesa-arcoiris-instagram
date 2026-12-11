@@ -881,17 +881,22 @@
   "approved": true,
   "status": "pending",
   "ig_story_ids": [],
-  "opening_published": false,
+  "opening_published": true,
   "events": [
    {
     "id": "313111945",
     "photos": [
      "https://secure.meetupstatic.com/photos/event/c/d/5/e/highres_532492574.jpeg"
     ],
-    "status": "pending",
-    "ig_story_ids": []
+    "status": "published",
+    "ig_story_ids": [
+     "18021815120969348"
+    ],
+    "published_at": "2026-12-11T19:06:48+00:00"
    }
-  ]
+  ],
+  "opening_story_id": "17980150899175000",
+  "opening_published_at": "2026-12-11T19:06:37+00:00"
  },
  {
   "venue": "lapala",

@@ -892,8 +892,9 @@
    }
   ],
   "approved": true,
-  "status": "pending",
-  "ig_media_id": null
+  "status": "published",
+  "ig_media_id": "18084174836394609",
+  "published_at": "2026-12-14T19:06:19+00:00"
  },
  {
   "id": "313774308",

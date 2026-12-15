@@ -517,8 +517,11 @@
     "photos": [
      "https://secure.meetupstatic.com/photos/event/a/9/d/a/highres_530563482.jpeg"
     ],
-    "status": "pending",
-    "ig_story_ids": []
+    "status": "published",
+    "ig_story_ids": [
+     "18097908185212023"
+    ],
+    "published_at": "2026-12-15T19:06:41+00:00"
    }
   ],
   "opening_story_id": "18137841115677375",

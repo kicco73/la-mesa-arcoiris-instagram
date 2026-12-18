@@ -1334,7 +1334,9 @@
    }
   ],
   "approved": true,
-  "status": "pending"
+  "status": "published",
+  "ig_media_id": "18381743989210130",
+  "published_at": "2026-12-18T19:07:06+00:00"
  },
  {
   "id": "review-07",

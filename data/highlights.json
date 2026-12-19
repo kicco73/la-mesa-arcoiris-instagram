@@ -912,17 +912,22 @@
   "approved": true,
   "status": "pending",
   "ig_story_ids": [],
-  "opening_published": false,
+  "opening_published": true,
   "events": [
    {
     "id": "312944436",
     "photos": [
      "https://secure.meetupstatic.com/photos/event/1/4/1/f/highres_532445151.jpeg"
     ],
-    "status": "pending",
-    "ig_story_ids": []
+    "status": "published",
+    "ig_story_ids": [
+     "18199834624396475"
+    ],
+    "published_at": "2026-12-19T19:06:58+00:00"
    }
-  ]
+  ],
+  "opening_story_id": "18118907894585120",
+  "opening_published_at": "2026-12-19T19:06:43+00:00"
  },
  {
   "venue": "fiorito",

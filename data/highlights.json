@@ -940,17 +940,22 @@
   "approved": true,
   "status": "pending",
   "ig_story_ids": [],
-  "opening_published": false,
+  "opening_published": true,
   "events": [
    {
     "id": "315244753",
     "photos": [
      "https://secure.meetupstatic.com/photos/event/a/7/8/3/highres_530562883.jpeg"
     ],
-    "status": "pending",
-    "ig_story_ids": []
+    "status": "published",
+    "ig_story_ids": [
+     "18057194903603531"
+    ],
+    "published_at": "2026-12-29T19:07:11+00:00"
    }
-  ]
+  ],
+  "opening_story_id": "18015736056007145",
+  "opening_published_at": "2026-12-29T19:06:58+00:00"
  },
  {
   "venue": "navidad-2026",

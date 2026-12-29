@@ -1439,5 +1439,31 @@
   "status": "published",
   "ig_media_id": "17919636792508540",
   "published_at": "2026-12-04T15:57:03+00:00"
+ },
+ {
+  "id": "tapeo-bocachancla-2027-01-15",
+  "order": -2,
+  "kind": "announcement",
+  "event_title": "Tapeo en Bocachancla - La Mesa Arcoíris",
+  "event_date": "2027-01-15T21:00:00+01:00",
+  "caption": "🥘 Tapeo en Bocachancla\n\n¡Volvemos a Bocachancla! Tapas para compartir, buen vino, vermut y la mejor compañía para empezar el año con buen pie.\n\n📍 Bocachancla · Carrer de la Diputació 77, Eixample\n🗓️ Viernes 15 de enero · 21:00 h\n\n¿Te apuntas? Escríbenos por DM o déjanos un comentario y te guardamos sitio 🌈\n\n#LaMesaArcoiris #GayBarcelona #AmigosGays #BarcelonaLGBT #QuedadasBarcelona #Tapas #RestaurantesBarcelona",
+  "photos": [
+   {
+    "src": "assets/bocachancla-2027-01-15/post.jpg",
+    "fit": "contain",
+    "enhance": false
+   },
+   {
+    "src": "https://secure.meetupstatic.com/photos/event/c/4/a/7/highres_532910343.jpeg",
+    "fit": "contain"
+   },
+   {
+    "src": "https://secure.meetupstatic.com/photos/event/5/e/0/e/highres_532404078.jpeg",
+    "fit": "contain"
+   }
+  ],
+  "approved": true,
+  "status": "pending",
+  "ig_media_id": null
  }
 ]

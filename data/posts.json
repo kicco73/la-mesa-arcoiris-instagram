@@ -1467,5 +1467,22 @@
   "status": "published",
   "ig_media_id": "18113703742968257",
   "published_at": "2026-12-29T19:45:40+00:00"
+ },
+ {
+  "id": "copas-santamaria-2027-01-08",
+  "order": -2,
+  "kind": "announcement",
+  "event_title": "Copas en Santa Maria - La Mesa Arcoíris",
+  "event_date": "2027-01-08T19:30:00+01:00",
+  "caption": "🍸 Copas en Santa Maria\n\n¡Empezamos el finde tomando algo juntos! Nos vemos en Santa Maria, en pleno Raval, para unas copas, unas risas y buena compañía. Ven solo o con amigos: siempre hay sitio en la barra 🌈\n\n📍 Santa Maria · Carrer de Joaquín Costa 37, Raval\n🗓️ Viernes 8 de enero · 19:30 h\n\n¿Te apuntas? Escríbenos por DM o déjanos un comentario 🥂\n\n#LaMesaArcoiris #GayBarcelona #AmigosGays #BarcelonaLGBT #QuedadasBarcelona #Raval #CopasBarcelona #AfterWork",
+  "photos": [
+   {
+    "src": "assets/santamaria-2027-01-08/post.jpg",
+    "fit": "contain",
+    "enhance": false
+   }
+  ],
+  "approved": false,
+  "status": "pending"
  }
 ]

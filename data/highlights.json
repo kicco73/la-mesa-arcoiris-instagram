@@ -980,5 +980,26 @@
     "published_at": "2026-11-28T19:07:03+00:00"
    }
   ]
+ },
+ {
+  "venue": "santamaria",
+  "title": "Santa Maria",
+  "subtitle": "Copas · Raval",
+  "line": "Viernes 8 de enero · 19:30 h",
+  "photos": [],
+  "approved": true,
+  "status": "published",
+  "ig_story_ids": [],
+  "opening_published": true,
+  "events": [
+   {
+    "id": "copas-santamaria-2027-01-08",
+    "photos": [
+     "assets/santamaria-2027-01-08/story.jpg"
+    ],
+    "status": "pending",
+    "ig_story_ids": []
+   }
+  ]
  }
 ]
